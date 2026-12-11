@@ -7,7 +7,7 @@ app = Flask(__name__)
 class Barbie:
 
     def check_name(self, name):
-        if name.strip().lower() == "archana":
+        if name.strip().lower() == "Yashika":
             return "success", True
 
         else:
